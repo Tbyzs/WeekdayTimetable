@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">一周课表</string>
+    <string name="timetable_title">课程表</string>
+    <string name="today">今天</string>
+    <string name="today_marker">今日</string>
+    <string name="day_courses">%1$s课程</string>
+    <string name="course_count">共 %1$d 节课</string>
+    <string name="period_number">第 %1$d 节</string>
+    <string name="classroom_label">教室 · %1$s</string>
+    <string name="add_course">添加课程</string>
+    <string name="edit_course">编辑课程</string>
+    <string name="edit">编辑</string>
+    <string name="edit_named_course">编辑%1$s</string>
+    <string name="delete_named_course">删除%1$s</string>
+    <string name="course_day">上课星期</string>
+    <string name="course_period">节次</string>
+    <string name="period_hint">请输入正整数，如 1</string>
+    <string name="course_name">课程名称</string>
+    <string name="course_room">教室</string>
+    <string name="course_start_time">开始时间</string>
+    <string name="course_end_time">结束时间</string>
+    <string name="time_input_hint">24 小时制，请手动输入，如 08:00</string>
+    <string name="course_time_range">时间 · %1$s 至 %2$s</string>
+    <string name="course_time_missing">时间待补充，左滑后编辑设置</string>
+    <string name="invalid_start_time">请输入有效的开始时间，如 08:00。</string>
+    <string name="invalid_end_time">请输入有效的结束时间，如 08:45。</string>
+    <string name="invalid_time_range">结束时间须晚于开始时间，请填写同一天的时间段。</string>
+    <string name="save">保存</string>
+    <string name="saving">保存中…</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="delete_title">删除这节课？</string>
+    <string name="delete_message">%1$s · 第 %2$d 节\n%3$s · %4$s</string>
+    <string name="no_courses">当天还没有课程</string>
+    <string name="no_courses_hint">点击下方“添加课程”，填写课程名称、教室和课程时间。</string>
+    <string name="weekend_title">周末无课</string>
+    <string name="weekend_hint">可以切换到周一至周五，查看或安排课程。</string>
+    <string name="loading">正在读取课程…</string>
+    <string name="load_failed">课程读取失败，请重试。</string>
+    <string name="retry">重试</string>
+    <string name="saved">课程已保存</string>
+    <string name="deleted">课程已删除</string>
+    <string name="save_failed">保存失败，请重试。</string>
+    <string name="delete_failed">删除失败，请重试。</string>
+    <string name="duplicate_period">该星期的这一节已有课程，请更换节次或编辑已有课程。</string>
+    <string name="course_missing">这节课已被删除，请重新添加。</string>
+    <string name="invalid_weekday">请选择星期一至星期五。</string>
+    <string name="invalid_period">节次须为有效的正整数。</string>
+    <string name="invalid_name">请填写课程名称。</string>
+    <string name="invalid_room">请填写教室。</string>
+    <string-array name="weekdays">
+        <item>星期一</item><item>星期二</item><item>星期三</item><item>星期四</item>
+        <item>星期五</item><item>星期六</item><item>星期日</item>
+    </string-array>
+    <string-array name="weekdays_short">
+        <item>周一</item><item>周二</item><item>周三</item><item>周四</item>
+        <item>周五</item><item>周六</item><item>周日</item>
+    </string-array>
+</resources>

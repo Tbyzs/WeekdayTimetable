@@ -1,0 +1,4 @@
+{
+ "host":{"packageName":"com.example.weekdaytimetable","componentName":"com.example.weekdaytimetable.LessonProvider","minHostVersion":4},
+ "card":{"support":"notification_sm|notification_md|notification_lg"}
+}

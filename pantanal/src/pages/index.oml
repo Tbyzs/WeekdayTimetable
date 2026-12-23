@@ -1,0 +1,24 @@
+<template>
+  <card-template entry="notification" category="modular">
+    <compact>
+      <leading>
+        <image level="A*" src="assets/images/logo.png"></image>
+        <text level="B*">{{ minutes }}分钟</text>
+      </leading>
+    </compact>
+    <expanded level="F1*" bg-color="#123D32">
+      <center category="common">
+        <text level="B1*">{{ course }}</text>
+        <text level="C1">教室 {{ room }}</text>
+        <text level="C2">{{ time }} 上课</text>
+        <text level="C3">还有 {{ minutes }} 分钟</text>
+        <image level="D1" src="assets/images/logo.png"></image>
+      </center>
+    </expanded>
+    <image level="A1*" src="assets/images/logo.png"></image>
+  </card-template>
+</template>
+<data>
+{"uiData":{"minutes":"25","course":"高等数学","room":"A栋 302","time":"08:00"}}
+</data>
+
